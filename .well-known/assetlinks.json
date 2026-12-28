@@ -1,1 +1,14 @@
-
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.toxyr.twa",
+      "sha256_cert_fingerprints": [
+        "EF:FF:F3:74:FE:89:28:69:82:E8:4E:51:47:FF:1D:93:52:33:76:9F:54:41:53:09:99:38:47:DC:96:2D:31:1C"
+      ]
+    }
+  }
+]
